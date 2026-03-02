@@ -1,0 +1,28 @@
+.home {
+  background-color: #e5e5e500;
+  display: flex;
+  button {
+    font-size: 50px;
+    text-align: center;
+    border: none;
+    background: none;
+    margin: 0 20px;
+  }
+  .main {
+    display: flex;
+    align-items: center;
+    margin-block: 30px;
+    height: 350px;
+    .visible {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      transition: 3s;
+      .nameParfume {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  }
+}

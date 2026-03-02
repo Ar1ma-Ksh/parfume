@@ -1,0 +1,80 @@
+.footer {
+  background-color: #212529;
+  h1,
+  h2,
+  p {
+    color: #fff;
+    font-weight: 600;
+  }
+  h1 {
+    font-size: 40px;
+  }
+  h2 {
+    font-size: 24px;
+  }
+  p {
+    font-size: 14px;
+    width: 350px;
+  }
+  .main {
+    display: flex;
+    justify-content: space-between;
+    padding-block: 20px;
+    .leftChunk {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      .form {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        input {
+          width: 385px;
+          height: 43px;
+          color: #f8f9fa;
+          border-radius: 8px;
+          border: none;
+          color: black;
+          padding: 10px;
+        }
+        button {
+          width: 141px;
+          height: 43px;
+          background-color: #adb5bd;
+          color: #212529;
+          font-weight: 600;
+          font-size: 20px;
+          border-radius: 8px;
+          border: none;
+        }
+      }
+    }
+    .rightChunk {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      h1,
+      h2,
+      p,
+      svg {
+        direction: rtl;
+        text-align: right;
+      }
+      .socialMedias {
+        display: flex;
+        align-items: center;
+        justify-content: end;
+        gap: 70px;
+        svg {
+          color: #fff;
+          font-size: 35px;
+        }
+      }
+    }
+  }
+}
+
+svg {
+  cursor: pointer;
+}

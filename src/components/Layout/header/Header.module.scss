@@ -1,0 +1,24 @@
+.header {
+  display: flex;
+  background-color: #bfc6cc;
+  .nav {
+    margin-block: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    ul {
+      display: flex;
+      gap: 70px;
+      li {
+        font-size: 32px;
+        color: #212529;
+      }
+    }
+  }
+  .actions {
+    display: flex;
+    font-size: 30px;
+    gap: 50px;
+    color: #212529;
+  }
+}

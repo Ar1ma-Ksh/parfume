@@ -1,0 +1,23 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #212529;
+  height: 100px;
+  h1 {
+    font-size: 48px;
+    font-weight: 600;
+    color: #fff;
+  }
+  .main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    li {
+      width: 360px;
+      height: 2px;
+      background-color: #fff;
+    }
+  }
+}
